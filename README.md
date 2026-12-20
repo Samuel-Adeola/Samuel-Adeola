@@ -10,23 +10,7 @@ Information Security and IAM Analyst with experience in enhancing enterprise sec
 ## PROFESSIONAL GOALS
 Aspiring to advance my expertise in Security Operations Center (SOC) management, threat hunting, incident detection and response, and information security auditing, with a strong focus on governance, risk, and compliance (GRC). Passionate about strengthening proactive defence strategies, conducting adversary emulation, and enhancing the security and resilience of critical infrastructure.
     
-## Master of Science in Computing and Information Systems (Information Security)
 
-Athabasca University
-
-Identity and Access Management Projects:
-
-| Course Name  |Project Title | Skills   | Link         |
-|--------------|--------------|----------|--------------|
-|COMP 501_Systems Development with Emerging Technology|              |          |              |
-|COMP 505_Operations Management in Information Systems|              |          |              |
-|COMP 602_Enterprise Information Management              |              |          |              |
-|COMP 604_Enterprise Computer Networks| aaaaaaaaaaaaa| bbbbbbbbb|cccccccccccccc|
-|COMP 605_Project Management for Information Systems|              |          |              |
-|COMP 660_Enterprise Information and Network Security|              |          |              |
-|              |              |          |              |
-|              |              |          |              |
-|              |              |          |              |
 
 
 ## PROJECTS
@@ -41,16 +25,7 @@ Identity and Access Management Projects:
 |   |                |               |          |
 
 
-## PROJECTS 2
 
-Athabasca University:
-
-| Domain  |Project Title                        | Skills              | Link         |
-|---|-------------------------------------|---------------------|--------------|
-| xxxxxxxxxxxxxxxxxx| aaaaaaaaaaaaaaaaaaaa| bbbbbbbbbbbbbbbbbbbb|https://github.com/Samuel-Adeola/AthabascaUniversity-/tree/main/COMP660_EnterpriseInformation%2BNetworkSecurity |
-| xxx| aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa | bbbbbbbbbbbbbbbbbbbb|cccccccccccccccccccc|
-|   |                |               |          |
-|   |                |               |          |
 
 SIEM Projects:
 
