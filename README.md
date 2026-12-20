@@ -28,7 +28,7 @@ Athabasca University:
 
 | Domain  |Project Title                        | Skills              | Link         |
 |---|-------------------------------------|---------------------|--------------|
-| xxxxxxxxxxxxxxxxxx| aaaaaaaaaaaaaaaaaaaa| bbbbbbbbbbbbbbbbbbbb|cccccccccccccccccccc |
+| xxxxxxxxxxxxxxxxxx| aaaaaaaaaaaaaaaaaaaa| bbbbbbbbbbbbbbbbbbbb|https://github.com/Samuel-Adeola/AthabascaUniversity-/tree/main/COMP660_EnterpriseInformation%2BNetworkSecurity |
 | xxx| aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa | bbbbbbbbbbbbbbbbbbbb|cccccccccccccccccccc|
 |   |                |               |          |
 |   |                |               |          |
