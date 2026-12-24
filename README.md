@@ -53,16 +53,17 @@ network security and IT service management.
 | CompTIA Network Vulnerability Assessment Professional (CNVP) | CompTIA | Network Vulnerability Assessment |
 | ITIL 4 Foundation | PeopleCert | IT Service Management |
 
-🎓 EDUCATION
+## EDUCATION
 Master of Science (MSc) in Computing and Information Systems
+
 Athabasca University, Canada | In Progress
+
 Focus: Information Security, Enterprise Cybersecurity and Distributed Systems.
 
 Cybersecurity Specialist Diploma
+
 CDI College, Canada | Completed
 
-Bachelor of Agriculture (B.Agric.) in Agricultural Economics
-University name | Completed
 
 ## PROJECTS
 
