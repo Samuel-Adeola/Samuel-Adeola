@@ -65,7 +65,7 @@ Cybersecurity Specialist Diploma
 CDI College, Canada | Completed
 
 
-## 🛠️ TECHNICAL SKILLS & COMPETENCIES
+##  TECHNICAL SKILLS & COMPETENCIES
 
 ### Governance, Risk & Compliance
 
@@ -122,6 +122,54 @@ CDI College, Canada | Completed
 | **AI Governance** | AI risk assessment, policy governance and emerging technology risk |
 | **GRC Engineering** | Compliance automation and continuous control monitoring |
 | **Business Resilience** | Operational resilience, fault tolerance and recovery |
+
+
+## FEATURED PROJECTS
+
+A collection of practical cybersecurity projects demonstrating
+the application of security governance, identity management,
+risk assessment, automation and technical security controls.
+
+### 01 — Audit-Driven Identity and Access Management Automation
+
+**Domain:** Identity Governance | IT Audit | Security Compliance
+
+This project explores the automation of identity and access
+management processes within Active Directory to support security
+monitoring, audit readiness and regulatory compliance.
+
+It combines PowerShell automation and Splunk monitoring to
+demonstrate how organizations can improve visibility into
+identity-related activities and strengthen access controls.
+
+**Technologies:** Active Directory • PowerShell • Splunk • SIEM • IAM
+
+**Business Value:** Access governance, audit readiness, control
+effectiveness and security monitoring.
+
+[![View Repository](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Edward-Peter/GRC-Identity_Access_Management_Project)
+
+---
+
+### 02 — Active Directory Domain Services Implementation and Management
+
+**Domain:** Identity Security | Infrastructure Security | IT Administration
+
+This project explores the implementation and administration of
+Active Directory Domain Services (AD DS) to support centralized
+user management, resource organization and identity administration.
+
+It incorporates PowerShell automation and Agile project
+management principles to support structured implementation.
+
+**Technologies:** Active Directory • PowerShell • AD DS • Agile
+
+**Business Value:** Centralized identity administration,
+consistent access management and operational efficiency.
+
+[![View Repository](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Edward-Peter/IAM_ActiveDirectory_ProjectLabs-)
+
+---
 
 
 ## PROJECTS
