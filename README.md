@@ -1,13 +1,10 @@
-## Hello, I'm Samuel
+## ABOUT ME
 IT Security and Compliance Analyst | Identity and Access Management Engineer | IT AUDIT  |GRC | RISK ANALYST | 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?style=flat&logo=linkedin&link=https://www.linkedin.com/in/samueladeola)](https://www.linkedin.com/in/samueladeola)
 [![Medium](https://img.shields.io/badge/Medium-Profile-black?style=flat&logo=medium&link=https://medium.com/@Samuel_Adeola)](https://medium.com/@Samuel_Adeola)
 
-## PROFESSIONAL SUMMARY
-Information Security and IAM Analyst with experience in enhancing enterprise security through identity governance, vulnerability management, and regulatory compliance. Proven record of reducing critical vulnerabilities, eliminating IAM risks, and improving incident response efficiency through automation. Skilled in AD, Azure AD, CIAM, MFA/SSO, and leading security tools, including Splunk, Nessus, and Wireshark. Certified in Security+, PenTest+, Network+ and SC-300, and currently pursuing an MSc in Information Security. I bring a potent blend of technical expertise, alignment with governance, and strategic vision to strengthen security postures, reduce risks, and safeguard critical infrastructure in regulated environments.
 
-## ABOUT ME
 A business-focused Information Security and Governance, Risk and Compliance (GRC) professional with over four years of experience helping organizations reduce cyber risk exposure, strengthen internal controls, improve compliance efficiency and safeguard business-critical assets.
 
 My expertise spans IT audit and assurance, enterprise and cyber risk management, identity and access management (IAM), vulnerability management, cloud security and security operations. I combine technical cybersecurity capabilities with business risk analysis to evaluate control effectiveness, identify security gaps, prioritize remediation and support informed security investment decisions.
@@ -18,12 +15,12 @@ My technical experience includes Microsoft Entra ID, Active Directory, ServiceNo
 
 I hold professional certifications in Microsoft Identity and Access Administration (SC-300), CompTIA Security+, PenTest+, Network+, CNVP and ITIL 4 Foundation. I have also successfully passed the ISACA CISA and CRISC examinations.
 
-Currently pursuing a Master of Science in Computing and Information Systems at Athabasca University, my research interests include AI governance, security compliance automation, cloud resilience and secure distributed systems.
+I am currently pursuing a Master of Science in Computing and Information Systems at Athabasca University; my research interests include AI governance, security compliance automation, cloud resilience, and secure distributed systems.
 
 This portfolio showcases my practical application of cybersecurity principles through technical implementations, enterprise GRC simulations, security assessments, automation projects and applied research, with an emphasis on solving real-world business and security challenges.
 
 ## PROFESSIONAL GOALS
-My professional goal is to advance the integration of cybersecurity, enterprise risk management and business strategy through practical, measurable and technology-driven security solutions.
+My professional goal is to advance the integration of cybersecurity, enterprise risk management, and business strategy through practical, measurable, technology-driven security solutions.
 
 My current areas of focus include:
 - Strengthening enterprise security governance, IT audit and regulatory compliance.
@@ -33,12 +30,8 @@ My current areas of focus include:
 - Developing security and compliance automation using Python and PowerShell.
 - Exploring AI governance, model risk and responsible adoption of emerging technologies.
 - Enhancing operational resilience, business continuity and enterprise security assurance.
+
 My long-term ambition is to progress into information security management and leadership, helping organizations make risk-informed decisions, protect critical assets and achieve sustainable business growth.
-
-## PROFESSIONAL GOALS
-Aspiring to advance my expertise in Security Operations Center (SOC) management, threat hunting, incident detection and response, and information security auditing, with a strong focus on governance, risk, and compliance (GRC). Passionate about strengthening proactive defence strategies, conducting adversary emulation, and enhancing the security and resilience of critical infrastructure.
-    
-
 
 
 ## PROJECTS
