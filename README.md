@@ -65,6 +65,65 @@ Cybersecurity Specialist Diploma
 CDI College, Canada | Completed
 
 
+## 🛠️ TECHNICAL SKILLS & COMPETENCIES
+
+### Governance, Risk & Compliance
+
+![ISO 27001](https://img.shields.io/badge/ISO-27001-005A9C?style=for-the-badge)
+![NIST](https://img.shields.io/badge/NIST-CSF-003366?style=for-the-badge)
+![SOC2](https://img.shields.io/badge/SOC-2-008080?style=for-the-badge)
+![CIS](https://img.shields.io/badge/CIS-Controls-005A9C?style=for-the-badge)
+![FAIR](https://img.shields.io/badge/FAIR-Risk%20Quantification-673AB7?style=for-the-badge)
+
+### Security and GRC Technologies
+
+![ServiceNow](https://img.shields.io/badge/ServiceNow-IRM-008C7A?style=for-the-badge)
+![eramba](https://img.shields.io/badge/eramba-GRC-0066CC?style=for-the-badge)
+![CISO Assistant](https://img.shields.io/badge/CISO-Assistant-263B61?style=for-the-badge)
+![Splunk](https://img.shields.io/badge/Splunk-SIEM-65A637?style=for-the-badge&logo=splunk&logoColor=white)
+![Sentinel](https://img.shields.io/badge/Microsoft-Sentinel-0078D4?style=for-the-badge)
+![Nessus](https://img.shields.io/badge/Tenable-Nessus-005A9C?style=for-the-badge)
+
+### Cloud Security and Identity Management
+
+![Azure](https://img.shields.io/badge/Microsoft-Azure-0078D4?style=for-the-badge)
+![AWS](https://img.shields.io/badge/AWS-Cloud-FF9900?style=for-the-badge)
+![Entra](https://img.shields.io/badge/Microsoft-Entra%20ID-0078D4?style=for-the-badge)
+![AD](https://img.shields.io/badge/Active-Directory-003366?style=for-the-badge)
+![IAM](https://img.shields.io/badge/IAM-Governance-008080?style=for-the-badge)
+
+### Automation, Analytics and Programming
+
+![Python](https://img.shields.io/badge/Python-Programming-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-Automation-5391FE?style=for-the-badge)
+![PowerBI](https://img.shields.io/badge/Power-BI-E4A100?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Microsoft-Excel-217346?style=for-the-badge)
+
+### Security Operations and Network Security
+
+![Wireshark](https://img.shields.io/badge/Wireshark-Network%20Analysis-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Snort](https://img.shields.io/badge/Snort-IDS-E93F33?style=for-the-badge)
+![Defender](https://img.shields.io/badge/Microsoft-Defender-0078D4?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+
+### Core Professional Competencies
+
+| Domain | Professional Capabilities |
+|---|---|
+| **Governance, Risk & Compliance** | Security governance, policy development, risk registers and regulatory compliance |
+| **IT Audit & Assurance** | ITGC, control testing, evidence validation and audit readiness |
+| **Enterprise Risk Management** | Risk assessment, treatment, monitoring, KRIs and executive reporting |
+| **Quantitative Cyber Risk** | FAIR methodology and financial exposure modelling |
+| **Identity & Access Management** | RBAC, MFA, SSO, privileged access and access reviews |
+| **Cloud Security & Governance** | Cloud controls, identity governance and compliance assessments |
+| **Third-Party Risk Management** | Vendor security assessments and due diligence |
+| **Security Operations** | SIEM monitoring, log analysis and incident investigation |
+| **Vulnerability Management** | Vulnerability assessment, remediation and patch management |
+| **AI Governance** | AI risk assessment, policy governance and emerging technology risk |
+| **GRC Engineering** | Compliance automation and continuous control monitoring |
+| **Business Resilience** | Operational resilience, fault tolerance and recovery |
+
+
 ## PROJECTS
 
 Identity and Access Management Projects:
