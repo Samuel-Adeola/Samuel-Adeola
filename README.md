@@ -34,6 +34,32 @@ My current areas of focus include:
 My long-term ambition is to progress into information security management and leadership, helping organizations make risk-informed decisions, protect critical assets and achieve sustainable business growth.
 
 
+## PROFESSIONAL CERTIFICATIONS
+
+My professional certifications complement my practical experience in
+information security, identity governance, vulnerability management,
+network security and IT service management.
+
+### Cybersecurity, Identity & IT Service Management
+
+| Certification | Issuing Organization | Area of Competence |
+|---|---|---|
+| Microsoft Certified: Identity and Access Administrator Associate (SC-300) | Microsoft | Identity & Access Management |
+| CompTIA Security+ | CompTIA | Information Security |
+| CompTIA PenTest+ | CompTIA | Penetration Testing & Security Assessment |
+| CompTIA Network+ | CompTIA | Network Infrastructure & Security |
+| CompTIA Network Vulnerability Assessment Professional (CNVP) | CompTIA | Network Vulnerability Assessment |
+| ITIL 4 Foundation | PeopleCert | IT Service Management |
+
+### Governance, Risk & IT Audit — Examinations Passed
+
+| Examination | Issuing Organization | Status |
+|---|---|---|
+| Certified Information Systems Auditor (CISA) | ISACA | Examination Passed |
+| Certified in Risk and Information Systems Control (CRISC) | ISACA | Examination Passed |
+
+
+
 ## PROJECTS
 
 Identity and Access Management Projects:
