@@ -42,59 +42,19 @@ network security and IT service management.
 
 ### Cybersecurity, Identity & IT Service Management
 
-| Certification | Issuing Organization | Area of Competence |
+| Certification | Issuing Organization | Professional Competency |
 |---|---|---|
-| CISA | ISACA | Certified Information Systems Auditor |
-| CRISC | ISACA | Certified in Risk and Information Systems Control|
-| Microsoft Certified: Identity and Access Administrator Associate (SC-300) | Microsoft | Identity & Access Management |
-| CompTIA Security+ | CompTIA | Information Security |
+| Certified Information Systems Auditor (CISA) | ISACA | IT Audit, Governance & Assurance |
+| Certified in Risk and Information Systems Control (CRISC) | ISACA | Enterprise Risk Management & IT Controls |
+| Microsoft Certified: Identity and Access Administrator Associate (SC-300) | Microsoft | IAM Security & Access Governance |
+| CompTIA Security+ | CompTIA | Information Security & Risk Management |
 | CompTIA PenTest+ | CompTIA | Penetration Testing & Security Assessment |
 | CompTIA Network+ | CompTIA | Network Infrastructure & Security |
 | CompTIA Network Vulnerability Assessment Professional (CNVP) | CompTIA | Network Vulnerability Assessment |
 | ITIL 4 Foundation | PeopleCert | IT Service Management |
 
+https://img.shields.io/badge/ISACA-CISA-005A9C?style=for-the-badge
 
-## PROFESSIONAL CERTIFICATIONS
-
-### Governance, Risk & Information Systems Audit
-
-![CISA](https://img.shields.io/badge/ISACA-CISA-005A9C?style=for-the-badge)
-![CRISC](https://img.shields.io/badge/ISACA-CRISC-007F86?style=for-the-badge)
-
-*CISA and CRISC examinations successfully passed.*
-
-### Cybersecurity & Identity Management
-
-![Microsoft](https://img.shields.io/badge/Microsoft-SC--300-0078D4?style=for-the-badge)
-![Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=for-the-badge)
-![PenTest+](https://img.shields.io/badge/CompTIA-PenTest%2B-B51C2B?style=for-the-badge)
-![Network+](https://img.shields.io/badge/CompTIA-Network%2B-C8202F?style=for-the-badge)
-![CNVP](https://img.shields.io/badge/CompTIA-CNVP-263B61?style=for-the-badge)
-
-### IT Service Management
-
-![ITIL](https://img.shields.io/badge/PeopleCert-ITIL%204%20Foundation-673AB7?style=for-the-badge)
-
-### Certification Portfolio
-
-| Certification | Issuing Organization | Professional Competency |
-|---|---|---|
-| **CISA** — Examination Passed | ISACA | IT Audit, Governance & Assurance |
-| **CRISC** — Examination Passed | ISACA | Enterprise Risk Management & IT Controls |
-| **SC-300** — Identity and Access Administrator Associate | Microsoft | Identity Security & Access Governance |
-| **Security+** | CompTIA | Information Security & Risk Management |
-| **PenTest+** | CompTIA | Penetration Testing & Security Assessment |
-| **Network+** | CompTIA | Network Infrastructure & Security |
-| **CNVP** — Network Vulnerability Assessment Professional | CompTIA | Vulnerability Assessment |
-| **ITIL 4 Foundation** | PeopleCert | IT Service Management |
-
-
-### Governance, Risk & IT Audit — Examinations Passed
-
-| Examination | Issuing Organization | Status |
-|---|---|---|
-| Certified Information Systems Auditor (CISA) | ISACA | Examination Passed |
-| Certified in Risk and Information Systems Control (CRISC) | ISACA | Examination Passed |
 
 
 
