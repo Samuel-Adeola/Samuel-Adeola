@@ -1,5 +1,5 @@
 ## ABOUT ME
-IT Security and Compliance Analyst | Identity and Access Management Engineer | IT AUDIT  |GRC | RISK ANALYST | 
+Information Security & GRC Analyst | ISO 27001 Auditor | IT Audit | Cyber Risk | Cloud Security | AI Governance | SC-300 | Security+ | PenTest+
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?style=flat&logo=linkedin&link=https://www.linkedin.com/in/samueladeola)](https://www.linkedin.com/in/samueladeola)
 [![Medium](https://img.shields.io/badge/Medium-Profile-black?style=flat&logo=medium&link=https://medium.com/@Samuel_Adeola)](https://medium.com/@Samuel_Adeola)
