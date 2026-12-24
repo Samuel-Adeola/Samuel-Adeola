@@ -53,9 +53,6 @@ network security and IT service management.
 | CompTIA Network Vulnerability Assessment Professional (CNVP) | CompTIA | Network Vulnerability Assessment |
 | ITIL 4 Foundation | PeopleCert | IT Service Management |
 
-https://img.shields.io/badge/ISACA-CISA-005A9C?style=for-the-badge
-
-
 
 
 ## PROJECTS
