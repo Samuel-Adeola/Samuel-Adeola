@@ -42,14 +42,14 @@ network security and IT service management.
 
 ### Cybersecurity, Identity & IT Service Management
 
-| Certification | Issuing Organization | Area of Competence |
-|---|---|---|
-| Microsoft Certified: Identity and Access Administrator Associate (SC-300) | Microsoft | Identity & Access Management |
-| CompTIA Security+ | CompTIA | Information Security |
-| CompTIA PenTest+ | CompTIA | Penetration Testing & Security Assessment |
-| CompTIA Network+ | CompTIA | Network Infrastructure & Security |
-| CompTIA Network Vulnerability Assessment Professional (CNVP) | CompTIA | Network Vulnerability Assessment |
-| ITIL 4 Foundation | PeopleCert | IT Service Management |
+| Certification | Issuing Organization | Area of Competence |---|
+|---|---|---| ---|
+| Microsoft Certified: Identity and Access Administrator Associate (SC-300) | Microsoft | Identity & Access Management | [![Microsoft Certified: Identity and Access Administrator Associate](https://img.shields.io/badge/Microsoft%20Certified-Identity%20and%20Access%20Administrator%20Associate-0078D4?logo=microsoft%20azure&logoColor=white&style=for-the-badge)](https://www.credly.com/) |
+| CompTIA Security+ | CompTIA | Information Security |--- |
+| CompTIA PenTest+ | CompTIA | Penetration Testing & Security Assessment | ---|
+| CompTIA Network+ | CompTIA | Network Infrastructure & Security |----|
+| CompTIA Network Vulnerability Assessment Professional (CNVP) | CompTIA | Network Vulnerability Assessment | --- |
+| ITIL 4 Foundation | PeopleCert | IT Service Management | ---|
 
 ### Governance, Risk & IT Audit — Examinations Passed
 
