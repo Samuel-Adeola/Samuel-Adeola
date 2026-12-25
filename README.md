@@ -147,7 +147,7 @@ identity-related activities and strengthen access controls.
 **Business Value:** Access governance, audit readiness, control
 effectiveness and security monitoring.
 
-[![View Repository](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)]([https://github.com/Edward-Peter/GRC-Identity_Access_Management_Project](https://github.com/Samuel-Adeola/GRC-Identity_Access_Management_Project))
+[![View Repository](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)]([https://github.com/Edward-Peter/GRC-Identity_Access_Management_Project](https://github.com/Samuel-Adeola/GRC-Identity_Access_Management_Project)
 
 ---
 
@@ -167,7 +167,7 @@ management principles to support structured implementation.
 **Business Value:** Centralized identity administration,
 consistent access management and operational efficiency.
 
-[![View Repository](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)]([https://github.com/Edward-Peter/IAM_ActiveDirectory_ProjectLabs](https://github.com/Samuel-Adeola/IAM_ActiveDirectory_ProjectLabs)-)
+[![View Repository](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Edward-Peter/IAM_ActiveDirectory_ProjectLabs](https://github.com/Samuel-Adeola/IAM_ActiveDirectory_ProjectLabs)
 
 ---
 
