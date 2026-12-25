@@ -272,13 +272,13 @@ technology leaders and business decision-makers.
 ## 🤝 CONNECT WITH ME
 
 I welcome professional opportunities, research collaborations
-and knowledge exchange in information security, governance,
-risk and compliance, IT audit, cloud security and emerging
+and knowledge exchange in cybersecurity governance, IT audit,
+enterprise risk management, cloud security and emerging
 technology governance.
 
-I am particularly interested in collaborating on projects
-that improve security control effectiveness, automate
-compliance processes and strengthen enterprise resilience.
+I am particularly interested in collaborating on initiatives
+that strengthen security controls, automate compliance processes,
+improve risk visibility and enhance organizational resilience.
 
 📍 **Alberta, Canada**
 
