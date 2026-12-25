@@ -46,6 +46,7 @@ network security and IT service management.
 |---|---|---|
 | Certified Information Systems Auditor (CISA) | ISACA | IT Audit, Governance & Assurance |
 | Certified in Risk and Information Systems Control (CRISC) | ISACA | Enterprise Risk Management & IT Controls |
+| Certified Identity and Access Manager (CIAM)| Identity Management Institute (IMI) | Identity Governance & Access Management |
 | Microsoft Certified: Identity and Access Administrator Associate (SC-300) | Microsoft | IAM Security & Access Governance |
 | CompTIA Security+ | CompTIA | Information Security & Risk Management |
 | CompTIA PenTest+ | CompTIA | Penetration Testing & Security Assessment |
@@ -268,6 +269,17 @@ research, technical investigations and enterprise risk management
 practices into practical insights for security professionals,
 technology leaders and business decision-makers.
 
+## 🏛️ PROFESSIONAL AFFILIATIONS & MEMBERSHIPS
+
+[![ISACA](https://img.shields.io/badge/ISACA-Member-005A9C?style=for-the-badge)](https://www.isaca.org/)
+[![FAIR Institute](https://img.shields.io/badge/FAIR_Institute-Member-673AB7?style=for-the-badge)](https://www.fairinstitute.org/)
+[![IMI](https://img.shields.io/badge/IMI-Member-008080?style=for-the-badge)](https://identitymanagementinstitute.org/)
+
+| Professional Organization | Membership | Professional Focus |
+|---|---|---|
+| **ISACA** | Member | Information Systems Audit, Governance, Risk and Compliance |
+| **FAIR Institute** | Member | Cyber Risk Quantification and Financial Risk Analysis |
+| **Identity Management Institute (IMI)** | Member | Identity Governance, Access Management and Information Protection |
 
 ## 🤝 CONNECT WITH ME
 
