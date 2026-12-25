@@ -172,6 +172,56 @@ consistent access management and operational efficiency.
 ---
 
 
+## 📚 APPLIED RESEARCH & PUBLICATIONS
+
+My research explores the intersection of cybersecurity, enterprise
+risk management, emerging technologies and distributed systems.
+It focuses on strengthening security governance, improving
+operational resilience and supporting risk-informed business decisions.
+
+### 🎓 Selected Graduate Research
+
+| Research Title | Research Focus | Methodology |
+|---|---|---|
+| **Enterprise Information Security Management in the AI Era** | AI governance, risk assessment, policy governance and audit readiness | Literature review and industry analysis |
+| **AI-Enhanced Enterprise Identity and Access Management Security** | Machine learning, authentication protocols, credential protection and Zero Trust | Applied cybersecurity research |
+| **Enhancing Cloud Resilience Through Fault-Tolerant Architectures and Automated Failure Recovery** | Cloud reliability, resilience engineering and automated recovery | Collaborative research and Python simulation |
+| **Data Consistency and Replication in Cloud-Based Distributed Systems** | Data integrity, consistency, authorization and replica recovery | Experimental modelling and Python simulation |
+
+### 📊 Selected Experimental Results
+
+| Research Area | Key Findings |
+|---|---|
+| Distributed Systems Simulation | 120 experimental trials |
+| Software Validation | 14 automated tests |
+| Coordinated Replication Correctness | 100% under tested conditions |
+| Asynchronous Replication | 66.67% stale-read rate (60/90) |
+| Authorization Validation | 100% expected outcomes (240/240) |
+| Replica Convergence | 50–200 ms |
+| Failure Recovery | 250–400 ms |
+
+*Results obtained from controlled academic simulations
+and experimental environments.*
+
+### 🔬 Current Research Interests
+
+- Artificial Intelligence Governance and Model Risk Management
+- GRC Engineering and Continuous Control Monitoring
+- Quantitative Cyber Risk Assessment
+- Enterprise Security Architecture and Zero Trust
+- Cloud Security Governance and Operational Resilience
+- Privacy, Data Governance and Information Protection
+- Identity Security and Automated Access Governance
+
+### ✍️ Professional Publications
+
+My professional writing focuses on translating cybersecurity
+research, technical investigations and enterprise risk management
+practices into practical insights for security professionals,
+technology leaders and business decision-makers.
+
+
+
 ## PROJECTS
 
 Identity and Access Management Projects:
