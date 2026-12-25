@@ -130,7 +130,7 @@ A collection of practical cybersecurity projects demonstrating
 the application of security governance, identity management,
 risk assessment, automation and technical security controls.
 
-### 01 — Audit-Driven Identity and Access Management Automation
+### 01 - Audit-Driven Identity and Access Management Automation
 
 **Domain:** Identity Governance | IT Audit | Security Compliance
 
@@ -151,7 +151,7 @@ effectiveness and security monitoring.
 
 ---
 
-### 02 — Active Directory Domain Services Implementation and Management
+### 02 - Active Directory Domain Services Implementation and Management
 
 **Domain:** Identity Security | Infrastructure Security | IT Administration
 
