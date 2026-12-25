@@ -267,7 +267,7 @@ risk management, emerging technologies and distributed systems.
 It focuses on strengthening security governance, improving
 operational resilience and supporting risk-informed business decisions.
 
-### 🎓 Selected Graduate Research
+### 🎓 Selected Experimental Results - Secure Data Consistency and Replication Research
 
 | Research Title | Research Focus | Methodology |
 |---|---|---|
@@ -288,6 +288,11 @@ operational resilience and supporting risk-informed business decisions.
 | Replica Convergence | 50–200 ms |
 | Failure Recovery | 250–400 ms |
 
+The experimental findings illustrate the trade-offs between replication performance, data consistency and authorization correctness. 
+Although all 240 authorization checks produced the expected outcomes, 60 of 90 asynchronous reads returned stale data under the 
+tested conditions. These results highlight the importance of evaluating data freshness alongside security and availability 
+requirements in distributed environments.
+
 *Results obtained from controlled academic simulations
 and experimental environments.*
 
@@ -301,7 +306,7 @@ and experimental environments.*
 - Privacy, Data Governance and Information Protection
 - Identity Security and Automated Access Governance
 
-### ✍️ Professional Publications
+### ✍️ Research and Writing Interests
 
 My professional writing focuses on translating cybersecurity
 research, technical investigations and enterprise risk management
@@ -334,7 +339,7 @@ improve risk visibility and enhance organizational resilience.
 📍 **Alberta, Canada**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samueladeola/)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@Samuel_Adeola))
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@Samuel_Adeola)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Samuel-Adeola)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samadeola2021@gmail.com)
 
