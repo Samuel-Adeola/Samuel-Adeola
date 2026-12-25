@@ -64,6 +64,8 @@ information security, identity governance, vulnerability management,
 network security and IT service management.
 
 ### Cybersecurity, Identity & IT Service Management
+<details>
+<summary><strong>🏆 View professional certifications and examination achievements</strong></summary>
 
 | Certification | Issuing Organization | Professional Competency |
 |---|---|---|
@@ -76,6 +78,8 @@ network security and IT service management.
 | CompTIA Network+ | CompTIA | Network Infrastructure & Security |
 | CompTIA Network Vulnerability Assessment Professional (CNVP) | CompTIA | Network Vulnerability Assessment |
 | ITIL 4 Foundation | PeopleCert | IT Service Management |
+
+</details>
 
 ## EDUCATION
 
@@ -169,6 +173,8 @@ network security and IT service management.
 A collection of practical cybersecurity projects demonstrating
 the application of security governance, identity management,
 risk assessment, automation and technical security controls.
+<details>
+<summary><strong>🔐 Explore Identity & Access Management Projects</strong></summary>
 
 ### 01 - Audit-Driven Identity and Access Management Automation
 
@@ -211,6 +217,9 @@ consistent access management and operational efficiency.
 
 ---
 
+</details><details>
+<summary><strong>☁️ Explore Cloud Security & Automation Projects</strong></summary>
+
 ### 03 - AWS Cloud Security Home Lab and Infrastructure Automation Using Terraform
 
 **Domain:** Cloud Security | Infrastructure as Code (IaC) | Security Automation
@@ -235,6 +244,9 @@ configuration effort and support repeatable security testing.
 
 ---
 
+</details><details>
+<summary><strong>🛡️ Explore Security Operations & Threat Hunting Projects</strong></summary>
+  
 ### 04 - Threat Hunting and Malicious Document Investigation Using Sysmon and Splunk
 
 **Domain:** Threat Hunting | Security Operations | Incident Investigation | SIEM
@@ -258,7 +270,7 @@ investigation capabilities.
 [![View Repository](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Samuel-Adeola/ThreatHunting-MaliciousDocument)
 
 ---
-
+</details>
 
 ## 📚 APPLIED RESEARCH & PUBLICATIONS
 
