@@ -171,6 +171,54 @@ consistent access management and operational efficiency.
 
 ---
 
+### 03 — AWS Cloud Security Home Lab and Infrastructure Automation Using Terraform
+
+**Domain:** Cloud Security | Infrastructure as Code (IaC) | Security Automation
+
+This project demonstrates the deployment of a cloud-based
+cybersecurity home laboratory using Amazon Web Services (AWS)
+and Terraform. It explores infrastructure automation, repeatable
+cloud provisioning and the establishment of a controlled
+environment for cybersecurity testing and investigation.
+
+The project provides a practical foundation for understanding
+cloud infrastructure management, configuration consistency
+and security engineering through Infrastructure as Code principles.
+
+**Technologies:** AWS • Terraform • Infrastructure as Code • Cloud Computing • Automation
+
+**Business Value:** Demonstrates how automated infrastructure
+provisioning can improve deployment consistency, reduce manual
+configuration effort and support repeatable security testing.
+
+[![View Repository](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Samuel-Adeola/CloudSecurity_AWS-Terraform_Lab-)
+
+---
+
+### 04 - Threat Hunting and Malicious Document Investigation Using Sysmon and Splunk
+
+**Domain:** Threat Hunting | Security Operations | Incident Investigation | SIEM
+
+This project investigates malicious documents containing
+embedded macros through endpoint event monitoring, security
+log analysis and real-time visualization using Sysmon and Splunk.
+
+The investigation demonstrates how security analysts can use
+centralized logging and endpoint telemetry to identify suspicious
+activities, examine process execution patterns and support
+evidence-based threat detection and incident investigation.
+
+**Technologies:** Splunk • Sysmon • SIEM • Windows Event Logs • Threat Hunting • Log Analysis
+
+**Business Value:** Demonstrates how centralized security
+monitoring can improve threat visibility, support early
+identification of malicious activity and strengthen incident
+investigation capabilities.
+
+[![View Repository](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Samuel-Adeola/ThreatHunting-MaliciousDocument)
+
+---
+
 
 ## 📚 APPLIED RESEARCH & PUBLICATIONS
 
