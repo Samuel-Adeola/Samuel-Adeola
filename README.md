@@ -273,7 +273,7 @@ investigation capabilities.
 </details>
 
 <details>
-<summary><strong>05 — Project Title</strong></summary>
+<summary><strong>05 - Future Project Title</strong></summary>
 
 ### Project Title
 
