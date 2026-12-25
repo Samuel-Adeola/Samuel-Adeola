@@ -6,8 +6,9 @@ Information Security & GRC Analyst | ISO 27001 Auditor
 
 IT Audit & Assurance • Enterprise Risk Management • Cloud Security • AI Governance • Identity Security
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?style=flat&logo=linkedin&link=https://www.linkedin.com/in/samueladeola)](https://www.linkedin.com/in/samueladeola)
-[![Medium](https://img.shields.io/badge/Medium-Profile-black?style=flat&logo=medium&link=https://medium.com/@Samuel_Adeola)](https://medium.com/@Samuel_Adeola)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samueladeola)
+[![Medium](https://img.shields.io/badge/Medium-Profile-black?style=flat&logo=medium&logoColor=white)](https://medium.com/@Samuel_Adeola)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github&logoColor=white)](https://github.com/Samuel-Adeola)
 
 
 A business-focused Information Security and GRC professional
