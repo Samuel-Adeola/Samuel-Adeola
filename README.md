@@ -36,7 +36,6 @@ security assessments, enterprise GRC simulations, technical
 implementations, automation projects and applied research.
 
 ## PROFESSIONAL GOALS
-## PROFESSIONAL GOALS
 
 My professional focus is strengthening the integration of
 cybersecurity, enterprise risk management and business strategy.
@@ -79,16 +78,12 @@ network security and IT service management.
 | ITIL 4 Foundation | PeopleCert | IT Service Management |
 
 ## EDUCATION
-Master of Science (MSc) in Computing and Information Systems
 
-Athabasca University, Canada | In Progress
-
-Focus: Information Security, Enterprise Cybersecurity and Distributed Systems.
-
-Cybersecurity Specialist Diploma
-
-CDI College, Canada | Completed
-
+| Qualification | Institution | Status |
+|---|---|---|
+| **MSc Computing and Information Systems** | Athabasca University, Canada | In Progress |
+| **Cybersecurity Specialist Diploma** | CDI College, Canada | Completed |
+| **Bachelor of Agriculture — Agricultural Economics** | Your University | Completed |
 
 ##  TECHNICAL SKILLS & COMPETENCIES
 
@@ -131,7 +126,26 @@ CDI College, Canada | Completed
 ![Defender](https://img.shields.io/badge/Microsoft-Defender-0078D4?style=for-the-badge)
 ![Linux](https://img.shields.io/badge/Linux-Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 
+### Cloud Infrastructure & Automation
+
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Sysmon](https://img.shields.io/badge/Microsoft-Sysmon-0078D4?style=for-the-badge)
+![Purview](https://img.shields.io/badge/Microsoft-Purview-0078D4?style=for-the-badge)
+
+### Research, Simulation & Data Analysis
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![SimPy](https://img.shields.io/badge/SimPy-3776AB?style=for-the-badge)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+
 ### Core Professional Competencies
+
+<details>
+<summary><strong>View Core Professional Competencies</strong></summary>
 
 | Domain | Professional Capabilities |
 |---|---|
@@ -148,6 +162,7 @@ CDI College, Canada | Completed
 | **GRC Engineering** | Compliance automation and continuous control monitoring |
 | **Business Resilience** | Operational resilience, fault tolerance and recovery |
 
+</details>
 
 ## FEATURED PROJECTS
 
