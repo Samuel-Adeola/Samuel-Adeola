@@ -272,6 +272,34 @@ investigation capabilities.
 ---
 </details>
 
+<details>
+<summary><strong>05 — Project Title</strong></summary>
+
+### Project Title
+
+**Domain:** Professional specialization
+
+Project description explaining the business problem,
+objectives, technical approach and implementation.
+
+**Technologies:** Technology 1 • Technology 2 • Technology 3
+
+**Key Findings:**
+
+- Finding 1
+- Finding 2
+- Finding 3
+
+**Business Value:** Explain the organizational benefits,
+risk reduction and practical application of the project.
+
+[![View Repository](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)](GITHUB-URL)
+
+[![Read Article](https://img.shields.io/badge/Medium-Read%20Article-12100E?style=for-the-badge&logo=medium&logoColor=white)](MEDIUM-URL)
+
+</details>
+
+
 ## 📚 APPLIED RESEARCH & PUBLICATIONS
 
 My research explores the intersection of cybersecurity, enterprise
