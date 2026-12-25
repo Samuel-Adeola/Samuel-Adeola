@@ -171,7 +171,7 @@ consistent access management and operational efficiency.
 
 ---
 
-### 03 — AWS Cloud Security Home Lab and Infrastructure Automation Using Terraform
+### 03 - AWS Cloud Security Home Lab and Infrastructure Automation Using Terraform
 
 **Domain:** Cloud Security | Infrastructure as Code (IaC) | Security Automation
 
