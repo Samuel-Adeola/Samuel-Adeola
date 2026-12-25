@@ -279,6 +279,9 @@ risk management, emerging technologies and distributed systems.
 It focuses on strengthening security governance, improving
 operational resilience and supporting risk-informed business decisions.
 
+<details>
+<summary><strong>🎓 Explore graduate research projects</strong></summary>Your graduate research titles, methodologies and research objectives.
+
 ### 🎓 Selected Experimental Results - Secure Data Consistency and Replication Research
 
 | Research Title | Research Focus | Methodology |
@@ -288,7 +291,11 @@ operational resilience and supporting risk-informed business decisions.
 | **Enhancing Cloud Resilience Through Fault-Tolerant Architectures and Automated Failure Recovery** | Cloud reliability, resilience engineering and automated recovery | Collaborative research and Python simulation |
 | **Data Consistency and Replication in Cloud-Based Distributed Systems** | Data integrity, consistency, authorization and replica recovery | Experimental modelling and Python simulation |
 
-### 📊 Selected Experimental Results
+</details><details>
+  
+<summary><strong>📊 View experimental results and research findings</strong></summary>
+
+### Secure Data Consistency and Replication Research
 
 | Research Area | Key Findings |
 |---|---|
@@ -308,6 +315,10 @@ requirements in distributed environments.
 *Results obtained from controlled academic simulations
 and experimental environments.*
 
+</details><details>
+  
+<summary><strong>🔬 Explore current research interests</strong></summary>
+
 ### 🔬 Current Research Interests
 
 - Artificial Intelligence Governance and Model Risk Management
@@ -317,6 +328,9 @@ and experimental environments.*
 - Cloud Security Governance and Operational Resilience
 - Privacy, Data Governance and Information Protection
 - Identity Security and Automated Access Governance
+- IT Project Management
+
+</details>
 
 ### ✍️ Research and Writing Interests
 
@@ -325,17 +339,28 @@ research, technical investigations and enterprise risk management
 practices into practical insights for security professionals,
 technology leaders and business decision-makers.
 
+</details><details>
+<summary><strong>✍️ Explore professional publications on Medium</strong></summary>Your published article titles and direct Medium links as they become available.
+
+
+</details>
+
 ## 🏛️ PROFESSIONAL AFFILIATIONS & MEMBERSHIPS
 
 [![ISACA](https://img.shields.io/badge/ISACA-Member-005A9C?style=for-the-badge)](https://www.isaca.org/)
 [![FAIR Institute](https://img.shields.io/badge/FAIR_Institute-Member-673AB7?style=for-the-badge)](https://www.fairinstitute.org/)
 [![IMI](https://img.shields.io/badge/IMI-Member-008080?style=for-the-badge)](https://identitymanagementinstitute.org/)
 
+<details>
+<summary><strong>🏛️ View professional affiliations and membership details</strong></summary>
+
 | Professional Organization | Membership | Professional Focus |
 |---|---|---|
 | **ISACA** | Member | Information Systems Audit, Governance, Risk and Compliance |
 | **FAIR Institute** | Member | Cyber Risk Quantification and Financial Risk Analysis |
 | **Identity Management Institute (IMI)** | Member | Identity Governance, Access Management and Information Protection |
+
+</details>
 
 ## 🤝 CONNECT WITH ME
 
