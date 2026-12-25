@@ -36,19 +36,27 @@ security assessments, enterprise GRC simulations, technical
 implementations, automation projects and applied research.
 
 ## PROFESSIONAL GOALS
-My professional goal is to advance the integration of cybersecurity, enterprise risk management, and business strategy through practical, measurable, technology-driven security solutions.
+## PROFESSIONAL GOALS
 
-My current areas of focus include:
-- Strengthening enterprise security governance, IT audit and regulatory compliance.
-- Developing GRC engineering and continuous control monitoring capabilities.
-- Applying quantitative cyber risk analysis to support financial and executive decision-making.
-- Advancing cloud security, identity governance and privileged access management.
-- Developing security and compliance automation using Python and PowerShell.
-- Exploring AI governance, model risk and responsible adoption of emerging technologies.
-- Enhancing operational resilience, business continuity and enterprise security assurance.
+My professional focus is strengthening the integration of
+cybersecurity, enterprise risk management and business strategy.
 
-My long-term ambition is to progress into information security management and leadership, helping organizations make risk-informed decisions, protect critical assets and achieve sustainable business growth.
+<details>
+<summary><strong>Explore my professional development goals</strong></summary>
 
+- Advance enterprise security governance, IT audit and regulatory compliance.
+- Develop GRC engineering and continuous control monitoring capabilities.
+- Apply quantitative cyber risk analysis to support executive decisions.
+- Strengthen cloud security, identity governance and privileged access management.
+- Develop security and compliance automation using Python and PowerShell.
+- Explore AI governance, model risk and responsible technology adoption.
+- Enhance operational resilience and business continuity.
+
+My long-term ambition is to progress into information security
+management and leadership, helping organizations make informed
+risk decisions and protect business-critical assets.
+
+</details>
 
 ## PROFESSIONAL CERTIFICATIONS
 
