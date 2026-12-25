@@ -221,42 +221,28 @@ practices into practical insights for security professionals,
 technology leaders and business decision-makers.
 
 
+## 🤝 CONNECT WITH ME
 
-## PROJECTS
+I welcome professional opportunities, research collaborations
+and knowledge exchange in information security, governance,
+risk and compliance, IT audit, cloud security and emerging
+technology governance.
 
-Identity and Access Management Projects:
+I am particularly interested in collaborating on projects
+that improve security control effectiveness, automate
+compliance processes and strengthen enterprise resilience.
 
-| Domain  |Project Title                        | Skills              | Link         |
-|---|-------------------------------------|---------------------|--------------|
-| GRC/Identity and Access Management| Automating an Audit-Driven Identity and Access Management Framework in Active Directory with Enhanced Security and Compliance |IAM, Active Directory, SIEM, Splunk, Audit, PowerShell | https://github.com/Samuel-Adeola/GRC-Identity_Access_Management_Project |
-| Active Directory Management | Active Directory Domain Services (AD DS) Implementation and Management for Organizational User and Resource Structure Using Agile Methodology | Active Directory, PowerShell Automation, Project Management | https://github.com/Samuel-Adeola/IAM_ActiveDirectory_ProjectLabs- |
-|   |                |               |          |
-|   |                |               |          |
+📍 **Alberta, Canada**
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR-LINKEDIN-URL)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](YOUR-MEDIUM-URL)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Edward-Peter)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL-ADDRESS)
 
+---
 
-
-SIEM Projects:
-
-|   |Project Title                        | Skills              | Link         |
-|---|-------------------------------------|---------------------|--------------|
-|   |                                     |                     |              |
-|   |                                     |                     |              |
-|   |                                     |                     |              |
-|   |                                     |                     |              |
-
-
-
-
-SOC Analyst Projects:
-
-|   |Project Title                        | Skills              | Link         |
-|---|-------------------------------------|---------------------|--------------|
-|   |                                     |                     |              |
-|   |                                     |                     |              | 
-|   |                                     |                     |              |
-|   |                                     |                     |              |
-|   |                                     |                     |              |
+*Building trust through effective governance, measurable risk
+reduction and resilient cybersecurity.*
 
 
 
