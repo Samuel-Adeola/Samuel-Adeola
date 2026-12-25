@@ -1,4 +1,4 @@
-## About me
+## ABOUT ME
 
 ## Samuel Adeola
 
@@ -10,19 +10,30 @@ IT Audit & Assurance • Enterprise Risk Management • Cloud Security • AI Go
 [![Medium](https://img.shields.io/badge/Medium-Profile-black?style=flat&logo=medium&link=https://medium.com/@Samuel_Adeola)](https://medium.com/@Samuel_Adeola)
 
 
-A business-focused Information Security and Governance, Risk and Compliance (GRC) professional with over four years of experience helping organizations reduce cyber risk exposure, strengthen internal controls, improve compliance efficiency and safeguard business-critical assets.
+A business-focused Information Security and GRC professional
+with over four years of experience helping organizations reduce
+cyber risk exposure, strengthen internal controls, improve
+compliance efficiency and protect business-critical assets.
 
-My expertise spans IT audit and assurance, enterprise and cyber risk management, identity and access management (IAM), vulnerability management, cloud security and security operations. I combine technical cybersecurity capabilities with business risk analysis to evaluate control effectiveness, identify security gaps, prioritize remediation and support informed security investment decisions.
+My expertise spans IT audit and assurance, enterprise risk
+management, identity governance, vulnerability management,
+cloud security and security operations. My background in
+regulated telecommunications provides a commercial perspective
+on operational risk, regulatory compliance and business resilience.
 
-My professional background in regulated telecommunications provides a commercial perspective on operational risk, regulatory compliance, fraud prevention and information protection. This foundation enables me to align cybersecurity initiatives with business objectives and organizational resilience.
+As an ISO 27001 Auditor, I combine technical cybersecurity
+capabilities with risk-based analysis to evaluate control
+effectiveness, identify compliance gaps and support informed
+security investment decisions.
 
-My technical experience includes Microsoft Entra ID, Active Directory, ServiceNow IRM, Microsoft Sentinel, Splunk, Nessus, Python and PowerShell, complemented by practical knowledge of ISO 27001, NIST CSF, SOC 2, CIS Controls and FAIR risk quantification.
+Currently pursuing an MSc in Computing and Information Systems
+at Athabasca University, I am particularly interested in AI
+governance, GRC engineering, quantitative cyber risk and
+cloud security.
 
-I hold professional certifications in Microsoft Identity and Access Administration (SC-300), CompTIA Security+, PenTest+, Network+, CNVP and ITIL 4 Foundation. I have also successfully passed the ISACA CISA and CRISC examinations.
-
-I am currently pursuing a Master of Science in Computing and Information Systems at Athabasca University; my research interests include AI governance, security compliance automation, cloud resilience, and secure distributed systems.
-
-This portfolio showcases my practical application of cybersecurity principles through technical implementations, enterprise GRC simulations, security assessments, automation projects and applied research, with an emphasis on solving real-world business and security challenges.
+This portfolio demonstrates my practical capabilities through
+security assessments, enterprise GRC simulations, technical
+implementations, automation projects and applied research.
 
 ## PROFESSIONAL GOALS
 My professional goal is to advance the integration of cybersecurity, enterprise risk management, and business strategy through practical, measurable, technology-driven security solutions.
