@@ -340,7 +340,7 @@ practices into practical insights for security professionals,
 technology leaders and business decision-makers.
 
 </details><details>
-<summary><strong>✍️ Explore professional publications on Medium</strong></summary>Your published article titles and direct Medium links as they become available.
+<summary><strong>✍️ Explore professional publications on Medium</strong></summary> Articles will be published on Medium, with links as they become available.
 
 
 </details>
