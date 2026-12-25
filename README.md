@@ -1,5 +1,10 @@
-## ABOUT ME
-Information Security & GRC Analyst | ISO 27001 Auditor | IT Audit | Cyber Risk | Cloud Security | AI Governance | SC-300 | Security+ | PenTest+
+## About me
+
+## Samuel Adeola
+
+Information Security & GRC Analyst | ISO 27001 Auditor
+
+IT Audit & Assurance • Enterprise Risk Management • Cloud Security • AI Governance • Identity Security
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?style=flat&logo=linkedin&link=https://www.linkedin.com/in/samueladeola)](https://www.linkedin.com/in/samueladeola)
 [![Medium](https://img.shields.io/badge/Medium-Profile-black?style=flat&logo=medium&link=https://medium.com/@Samuel_Adeola)](https://medium.com/@Samuel_Adeola)
